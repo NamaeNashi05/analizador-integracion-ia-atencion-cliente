@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Analizador de Integración IA - B2B</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Análisis de Integración: IA en Atención al Cliente</h1>
+        <p>Herramienta para la toma de decisiones técnicas y económicas.</p>
+    </header>
+
+    <main>
+        <section id="entrada-datos">
+            <h2>1. Datos del Caso</h2>
+            <div class="form-group">
+                <label>Tickets Mensuales:</label>
+                <input type="number" id="tickets" value="12000">
+            </div>
+            <div class="form-group">
+                <label>Coste Hora Soporte (€):</label>
+                <input type="number" id="costeHora" value="22">
+            </div>
+            <div class="form-group">
+                <label>Tiempo Actual (min):</label>
+                <input type="number" id="tiempoActual" value="12">
+            </div>
+            <div class="form-group">
+                <label>Tiempo con IA (min):</label>
+                <input type="number" id="tiempoIA" value="8">
+            </div>
+            <button onclick="calcular()">Calcular Impacto</button>
+        </section>
+
+        <section id="resultados">
+            <h2>2. Resultados Calculados</h2>
+            <div id="resultado-texto"></div>
+        </section>
+
+        <section id="comparativa">
+            <h2>3. Matriz Comparativa</h2>
+            <table>
+                <tr>
+                    <th>Criterio</th>
+                    <th>Opción A: API Externa</th>
+                    <th>Opción B: Cloud Gestionado</th>
+                </tr>
+                <tr>
+                    <td>Protección de Datos</td>
+                    <td>Riesgo medio (datos salen del entorno)</td>
+                    <td>Riesgo bajo (permanecen en el entorno cloud)</td>
+                </tr>
+                <tr>
+                    <td>Trazabilidad</td>
+                    <td>Limitada por el proveedor</td>
+                    <td>Alta y configurable</td>
+                </tr>
+            </table>
+        </section>
+
+        <section id="mini-raid">
+            <h2>4. Mini-RAID</h2>
+            <p><strong>Riesgo:</strong> Presencia de datos personales en tickets que requieren anonimización previa.</p>
+            <p><strong>Dependencia:</strong> Calidad de la base documental interna para la generación de respuestas.</p>
+        </section>
+
+        <section id="resumen-final">
+            <h2>5. Resumen para Entrega</h2>
+            <textarea id="output-resumen" readonly rows="10" style="width:100%"></textarea>
+        </section>
+    </main>
+
+    <footer>
+        <p>Aviso: No introducir datos personales reales.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
